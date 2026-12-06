@@ -39,3 +39,15 @@ This is a learning project, with zero AI generated base code.*
   - [ ] ...
 - [ ] Testing
 - [ ] Documentation
+
+## Develop
+
+`uv` is recommended.
+
+
+
+### Run Tests
+
+```bash
+uv run pytest
+```

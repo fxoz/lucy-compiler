@@ -1,10 +1,10 @@
 from rich import print  # noqa: F401
 
-from . import generator, lexer, parser, runtime
+from . import generator, lexer, parser
 from .language import FunctionDefinition
 
 
-def compile(source: str = None, file_path: str = None, *args, **kwargs):
+def compile(source: str | None, file_path: str | None) -> str:
     if source is None:
         with open(file_path, "r", encoding="utf8") as f:
             lucy_code = f.read()
@@ -22,7 +22,7 @@ def compile(source: str = None, file_path: str = None, *args, **kwargs):
     # with open("../debug/out.s", "w", encoding="utf8") as f:
     #     f.write(assembly)
 
-    return runtime.run(assembly, *args, **kwargs)
+    return assembly
 
 
 if __name__ == "__main__":
